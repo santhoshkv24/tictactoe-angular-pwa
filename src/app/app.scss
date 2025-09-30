@@ -1,0 +1,25 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    overflow: hidden;
+    background-color: black;
+    color: white;
+}
+
+li {
+    float: left;
+}
+
+li:first-child {
+    margin-right: 180px;
+}
+
+li:not(:first-child) {
+    margin-left: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}

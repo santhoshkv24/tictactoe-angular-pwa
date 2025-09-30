@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "tictactoe-angular-2407",
+    "public": "dist/tictac/browser",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/browser/index.html"
+      }
+    ]
+  }
+}

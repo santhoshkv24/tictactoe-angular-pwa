@@ -1,0 +1,17 @@
+<div class="max-w-md mx-auto text-center">
+  <table class="tic-tac-toe-board w-full max-w-[300px] mx-auto">
+    <tbody>
+      @for (row of getCells(); track $index; let rowIx = $index) {
+      <tr>
+        @for (col of row; track $index; let colIx = $index) {
+        <td [class]="col.class" (click)="board.set(colIx, rowIx)">{{ col.playerName }}</td>
+        }
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  <h1 class="mt-6 text-2xl font-semibold text-gray-800" [hidden]="board.getWinnerIx() === 0">The Winner is {{ winnerName }}</h1>
+
+  <button class="button mt-4 w-48 mx-auto" (click)="board.restart()">Play Again</button>
+</div>

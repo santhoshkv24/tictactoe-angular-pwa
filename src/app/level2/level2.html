@@ -1,0 +1,29 @@
+<div class="max-w-md mx-auto text-center">
+    <table class="tic-tac-toe-board w-full max-w-[300px] mx-auto">
+    <tbody>
+        <tr>
+            <td [class]="getStyle(0,0)" (click)="set(0, 0)">{{ getPlayerName(0, 0) }}</td>
+            <td [class]="getStyle(1,0)" (click)="set(1, 0)">{{ getPlayerName(1, 0) }}</td>
+            <td [class]="getStyle(2,0)" (click)="set(2, 0)">{{ getPlayerName(2, 0) }}</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td [class]="getStyle(0,1)" (click)="set(0, 1)">{{ getPlayerName(0, 1) }}</td>
+            <td [class]="getStyle(1,1)" (click)="set(1, 1)">{{ getPlayerName(1, 1) }}</td>
+            <td [class]="getStyle(2,1)" (click)="set(2, 1)">{{ getPlayerName(2, 1) }}</td>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td [class]="getStyle(0,2)" (click)="set(0, 2)">{{ getPlayerName(0,2) }}</td>
+            <td [class]="getStyle(1,2)" (click)="set(1, 2)">{{ getPlayerName(1,2) }}</td>
+            <td [class]="getStyle(2,2)" (click)="set(2, 2)">{{ getPlayerName(2,2) }}</td>
+        </tr>
+    </tbody>
+    </table>
+
+    <h1 class="mt-6 text-2xl font-semibold text-gray-800" [hidden]="getWinnerIx() === 0">The Winner is {{ winnerName }}</h1>
+
+    <button class="button mt-4 w-48 mx-auto" (click)="restart()">Play Again</button>
+</div>
